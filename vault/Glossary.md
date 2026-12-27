@@ -57,3 +57,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.94 Pre-1197 verification batch 16 repetition emergence compression serving safety cases]]
 - [[1B.95 Pre-1197 verification batch 17 creativity metrics provenance youth companions avatar]]
 - [[1B.96 Pre-1197 verification batch 18 homogeneity calibration griefbots crisis handling per]]
+- [[1B.97 Pre-1197 verification batch 19 computer-use harm dark patterns unlearning youth comp]]
