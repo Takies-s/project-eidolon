@@ -51,3 +51,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.88 Pre-1197 verification batch 10 uncertainty calibration and guest memory checked in f]]
 - [[1B.89 Pre-1197 verification batch 11 the substrate the judge and the benchmark checked in ]]
 - [[1B.90 Pre-1197 verification batch 12 personalisation friendship routing and creativity che]]
+- [[1B.91 Pre-1197 verification batch 13 emotion prompts autotelic scaffolds simulated societi]]
