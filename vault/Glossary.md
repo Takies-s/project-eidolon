@@ -53,3 +53,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.90 Pre-1197 verification batch 12 personalisation friendship routing and creativity che]]
 - [[1B.91 Pre-1197 verification batch 13 emotion prompts autotelic scaffolds simulated societi]]
 - [[1B.92 Pre-1197 verification batch 14 probes jailbreaks senses story state context and theo]]
+- [[1B.93 Pre-1197 verification batch 15 creativity metrics autotelic goals dialogue scale age]]
