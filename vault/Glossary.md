@@ -55,3 +55,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.92 Pre-1197 verification batch 14 probes jailbreaks senses story state context and theo]]
 - [[1B.93 Pre-1197 verification batch 15 creativity metrics autotelic goals dialogue scale age]]
 - [[1B.94 Pre-1197 verification batch 16 repetition emergence compression serving safety cases]]
+- [[1B.95 Pre-1197 verification batch 17 creativity metrics provenance youth companions avatar]]
