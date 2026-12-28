@@ -62,3 +62,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.99 Pre-1197 verification batch 21 adapters radiance fields adversarial and variational ]]
 - [[1B.100 Pre-1197 verification batch 22 external memory conditioning adapters efficient back]]
 - [[1B.101 Pre-1197 verification batch 23 frozen bridges latent planners video priors program-]]
+- [[1B.104 Pre-1197 verification batch 26 talking faces without metrics identity without numbe]]
