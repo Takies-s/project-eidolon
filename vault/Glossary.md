@@ -66,3 +66,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.105 Pre-1197 verification batch 27 zero-shot voices guided gesture promptable audio dia]]
 - [[1B.106 Pre-1197 verification batch 28 generic hearing face and body control surfaces gestu]]
 - [[1B.107 Pre-1197 verification batch 29 rehearsal physics learned simulators crowd trajector]]
+- [[1B.108 Pre-1197 verification batch 30 narrative plans blended levels dialogue state theory]]
