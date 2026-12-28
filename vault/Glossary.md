@@ -64,3 +64,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.101 Pre-1197 verification batch 23 frozen bridges latent planners video priors program-]]
 - [[1B.104 Pre-1197 verification batch 26 talking faces without metrics identity without numbe]]
 - [[1B.105 Pre-1197 verification batch 27 zero-shot voices guided gesture promptable audio dia]]
+- [[1B.106 Pre-1197 verification batch 28 generic hearing face and body control surfaces gestu]]
