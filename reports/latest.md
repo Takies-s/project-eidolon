@@ -1,13 +1,13 @@
-# 🎪 Project Eidolon Hourly Report — 2026-12-28 18:14 HKT
+# 🎪 Project Eidolon Hourly Report — 2026-12-31 20:13 HKT
 
-**+3887 words · +0 refs · +5 pages · +19 NIM calls** since last report
+**+2299 words · +0 refs · +3 pages · +116 NIM calls** since last report
 
 | Stat | Now | Change |
 |---|---|---|
-| Paper words | 369,390 | +3887 |
+| Paper words | 371,689 | +2299 |
 | References | [1]–[1608] | +0 |
-| PDF pages | 554 | +5 |
-| NIM router calls | 1905 | +19 |
+| PDF pages | 557 | +3 |
+| NIM router calls | 2021 | +116 |
 
 📄 PDF: [paper.pdf](../paper.pdf) (included in this repo, rebuilt whenever the paper changes)
 📦 Repo: luminous (public, so other agents can see it)
