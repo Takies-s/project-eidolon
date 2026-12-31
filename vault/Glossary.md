@@ -71,3 +71,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.110 Pre-1197 verification batch 32 tool-grounded self-correction debate and multi-agent]]
 - [[1B.111 Pre-1197 verification batch 33 apology negotiation frustration emotion regulation a]]
 - [[1B.112 Pre-1197 verification batch 34 moderation checkers carbon boundaries and inference ]]
+- [[1B.113 Composition of the five timescales separation is a condition to be measured not a d]]
