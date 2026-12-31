@@ -1,8 +1,8 @@
 ---
 section: 
 level: 2
-words: 41295
-refs_cited: 1617
+words: 41508
+refs_cited: 1627
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
 # References
@@ -2035,6 +2035,16 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1612] Sutton, Precup, Singh (1999; Artificial Intelligence 112(1-2):181-211), "Between MDPs and Semi-MDPs: A Framework for Temporal Abstraction in Reinforcement Learning", doi:10.1016/S0004-3702(99)00052-1 (abstract-level relied on)
 [1613] Nachum, Gu, Lee, Levine (2018; NeurIPS 2018), "Data-Efficient Hierarchical Reinforcement Learning", arXiv:1805.08296 https://arxiv.org/abs/1805.08296 (abstract-level relied on)
 [1614] McCloskey, Cohen (1989; Psychology of Learning and Motivation 24), "Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem", doi:10.1016/S0079-7421(08)60536-8 (abstract-level relied on)
-[1615] Dohare, Hernandez-Garcia, Lan, Rahman, Mahmood, Sutton (2024; Nature 632(8026):768-774), "Loss of Plasticity in Deep Continual Learning", doi:10.1038/s41586-024-07711-7 https://pmc.ncbi.nlm.nih.gov/articles/PMC11338828/ (abstract-level relied on)
-[1616] Yamashita, Tani (2008; PLoS Computational Biology 4(11):e1000220), "Emergence of Functional Hierarchy in a Multiple Timescale Neural Network Model: A Humanoid Robot Experiment", doi:10.1371/journal.pcbi.1000220 (abstract-level relied on)
+[1615] Dohare, Hernandez-Garcia, Lan, Rahman, Mahmood, Sutton (2024; Nature 632(8026):768-774), "Loss of Plasticity in Deep Continual Learning", doi:10.1038/s41586-024-07711-7 https://pmc.ncbi.nlm.nih.gov/articles/PMC11338828/ (full-text verified 2027-01-01, [[1B.114 Governor enforceability II a labelling oracle outside the creative loop and recover|§1B.114]])
+[1616] Yamashita, Tani (2008; PLoS Computational Biology 4(11):e1000220), "Emergence of Functional Hierarchy in a Multiple Timescale Neural Network Model: A Humanoid Robot Experiment", doi:10.1371/journal.pcbi.1000220 (full-text verified 2027-01-01, [[1B.114 Governor enforceability II a labelling oracle outside the creative loop and recover|§1B.114]])
 [1617] Yu, Kumar, Gupta, Levine, Hausman, Finn (2020; NeurIPS 2020), "Gradient Surgery for Multi-Task Learning", arXiv:2001.06782 https://arxiv.org/abs/2001.06782 (abstract-level relied on)
+[1618] Biba (1977; MITRE ESD-TR-76-372), "Integrity Considerations for Secure Computer Systems", https://www.cerias.purdue.edu/apps/reports_and_papers/view/2834 (abstract-level relied on)
+[1619] Zdancewic, Myers (2001; IEEE Computer Security Foundations Workshop 2001), "Robust Declassification", https://www.cs.cornell.edu/zdance/csfw.pdf (abstract-level relied on)
+[1620] Myers, Sabelfeld, Zdancewic (2006; Journal of Computer Security), "Enforcing Robust Declassification and Qualified Robustness", https://www.cse.chalmers.se/~andrei/msz-jcs.pdf (abstract-level relied on)
+[1621] Schneider (2000; ACM Transactions on Information and System Security 3(1):30-50), "Enforceable Security Policies" (abstract-level relied on)
+[1622] Ligatti, Bauer, Walker (2005; International Journal of Information Security 4(1-2):2-16), "Edit Automata: Enforcement Mechanisms for Run-time Security Policies", http://users.ece.cmu.edu/~lbauer/papers/editauto.pdf (abstract-level relied on)
+[1623] Coker, Guttman, Loscocco, Herzog, Millen, O'Hanlon, Ramsdell, Segall, Sheehy, Sniffen (2011; International Journal of Information Security 10(2):63-81), "Principles of Remote Attestation", doi:10.1007/s10207-011-0124-7 (abstract-level relied on)
+[1624] Dijkstra (1974; Communications of the ACM 17(11):643-644), "Self-stabilizing Systems in Spite of Distributed Control", https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD426.html (abstract-level relied on)
+[1625] Castro, Liskov (1999; OSDI '99; journal version ACM Transactions on Computer Systems 20(4), 2002), "Practical Byzantine Fault Tolerance" / "Practical Byzantine Fault Tolerance and Proactive Recovery", doi:10.1145/571637.571640 (abstract-level relied on)
+[1626] Steinhardt, Koh, Liang (2017; NeurIPS 2017), "Certified Defenses for Data Poisoning Attacks", https://papers.neurips.cc/paper/2017/file/9d7311ba459f9e45ed746755a32dcd11-Paper.pdf (abstract-level relied on)
+[1627] Liu, Liang, Zhang, Liu, Li, Guo, Yu (2026; arXiv:2610.13267), "Forgetting is Not Always Bad: A Neuro-Inspired Memory Repair Mechanism for Poisoned LLM Agents", https://arxiv.org/html/2610.13267v1 (abstract-level relied on)
