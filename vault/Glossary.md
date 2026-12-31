@@ -69,3 +69,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.108 Pre-1197 verification batch 30 narrative plans blended levels dialogue state theory]]
 - [[1B.109 Pre-1197 verification batch 31 distilled search self-taught rationales game masters]]
 - [[1B.110 Pre-1197 verification batch 32 tool-grounded self-correction debate and multi-agent]]
+- [[1B.111 Pre-1197 verification batch 33 apology negotiation frustration emotion regulation a]]
