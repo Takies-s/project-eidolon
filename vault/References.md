@@ -1,8 +1,8 @@
 ---
 section: 
 level: 2
-words: 41714
-refs_cited: 1637
+words: 41919
+refs_cited: 1646
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
 # References
@@ -2040,9 +2040,9 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1617] Yu, Kumar, Gupta, Levine, Hausman, Finn (2020; NeurIPS 2020), "Gradient Surgery for Multi-Task Learning", arXiv:2001.06782 https://arxiv.org/abs/2001.06782 (abstract-level relied on)
 [1618] Biba (1977; MITRE ESD-TR-76-372), "Integrity Considerations for Secure Computer Systems", https://www.cerias.purdue.edu/apps/reports_and_papers/view/2834 (abstract-level relied on)
 [1619] Zdancewic, Myers (2001; IEEE Computer Security Foundations Workshop 2001), "Robust Declassification", https://www.cs.cornell.edu/zdance/csfw.pdf (full-text verified 2027-01-01, [[1B.115 Developmental transfer II helping probes with no-problem controls and exclusion as |§1B.115]])
-[1620] Myers, Sabelfeld, Zdancewic (2006; Journal of Computer Security), "Enforcing Robust Declassification and Qualified Robustness", https://www.cse.chalmers.se/~andrei/msz-jcs.pdf (abstract-level relied on)
+[1620] Myers, Sabelfeld, Zdancewic (2006; Journal of Computer Security), "Enforcing Robust Declassification and Qualified Robustness", https://www.cse.chalmers.se/~andrei/msz-jcs.pdf (full-text verified 2027-01-01, [[1B.116 The 20252026 paradigm sweep consolidation without inheriting updates slots without |§1B.116]])
 [1621] Schneider (2000; ACM Transactions on Information and System Security 3(1):30-50), "Enforceable Security Policies" (abstract-level relied on)
-[1622] Ligatti, Bauer, Walker (2005; International Journal of Information Security 4(1-2):2-16), "Edit Automata: Enforcement Mechanisms for Run-time Security Policies", http://users.ece.cmu.edu/~lbauer/papers/editauto.pdf (abstract-level relied on)
+[1622] Ligatti, Bauer, Walker (2005; International Journal of Information Security 4(1-2):2-16), "Edit Automata: Enforcement Mechanisms for Run-time Security Policies", http://users.ece.cmu.edu/~lbauer/papers/editauto.pdf (full-text verified 2027-01-01, [[1B.116 The 20252026 paradigm sweep consolidation without inheriting updates slots without |§1B.116]])
 [1623] Coker, Guttman, Loscocco, Herzog, Millen, O'Hanlon, Ramsdell, Segall, Sheehy, Sniffen (2011; International Journal of Information Security 10(2):63-81), "Principles of Remote Attestation", doi:10.1007/s10207-011-0124-7 (abstract-level relied on)
 [1624] Dijkstra (1974; Communications of the ACM 17(11):643-644), "Self-stabilizing Systems in Spite of Distributed Control", https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD426.html (full-text verified 2027-01-01, [[1B.115 Developmental transfer II helping probes with no-problem controls and exclusion as |§1B.115]])
 [1625] Castro, Liskov (1999; OSDI '99; journal version ACM Transactions on Computer Systems 20(4), 2002), "Practical Byzantine Fault Tolerance" / "Practical Byzantine Fault Tolerance and Proactive Recovery", doi:10.1145/571637.571640 (abstract-level relied on)
@@ -2058,3 +2058,12 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1635] Nowak, Sigmund (2005; Nature 437(7063):1291-1298), "Evolution of indirect reciprocity", doi:10.1038/nature04131 (abstract-level relied on)
 [1636] Anastassacos, Hailes, Musolesi (2020; AAAI 2020, Proceedings of the AAAI Conference on Artificial Intelligence 34(5)), "Partner Selection for the Emergence of Cooperation in Multi-Agent Systems Using Reinforcement Learning", doi:10.1609/aaai.v34i05.6190 (abstract-level relied on)
 [1637] Ueshima, Omidshafiei, Shirado (2024; AAMAS 2024), "Deconstructing Cooperation and Ostracism via Multi-Agent Reinforcement Learning", arXiv:2310.04623 (abstract-level relied on)
+[1638] Lin, Tu, Zhou, Pu, Li, Zhang, Fang, Wang (2026), "SE-JEPA: Self-Evolving Latent World Models", arXiv:2611.39434 (abstract-level relied on)
+[1639] Zhang, Yang, Zeitler, Wurzberger, Otte, Zu, Kooi, Yang, Yu, Braun (2026), "S²-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models", arXiv:2612.48468 (abstract-level relied on)
+[1640] Fujii, Murata (2025; IEEE Robotics and Automation Letters, accepted), "Real-World Robot Control by Deep Active Inference With a Temporally Hierarchical World Model", arXiv:2512.01924 (abstract-level relied on)
+[1641] Szadkowski, Faigl (2025; IEEE Transactions on Neural Networks and Learning Systems 36(10):19133-19144), "Lifelong Active Inference of Gait Control", doi:10.1109/TNNLS.2025.3579814 (abstract-level relied on)
+[1642] Nuijten, de Vries (2026), "Planning with Expected Free Energy in Learned World Models", arXiv:2611.36588 (abstract-level relied on)
+[1643] Friston, Da Costa, Tschantz, Heins, Buckley, Verbelen, Parr (2026; Nature Communications 17:10125), "Active inference and artificial reasoning", doi:10.1038/s41467-026-77209-5 (abstract-level relied on)
+[1644] Tinker, Doya, Tani (2025, revised 2026), "Curiosity-Driven Development of Action and Language in Robots Through Self-Exploration", arXiv:2510.05013 (abstract-level relied on)
+[1645] Romero, Baldassarre, Duro, Santucci (2025; RLDM 2025), "A Motivational Architecture for Open-Ended Learning Challenges in Robots", arXiv:2506.18454 (abstract-level relied on)
+[1646] Prakash, He, Guo, Tiwari, Serapio, Tao, Greenwald, Konidaris (2026; ICML 2026, PMLR 306), "Spectral Collapse Drives Loss of Plasticity in Deep Continual Learning", arXiv:2509.22335 (abstract-level relied on)
