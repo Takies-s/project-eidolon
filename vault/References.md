@@ -1,8 +1,8 @@
 ---
 section: 
 level: 2
-words: 41919
-refs_cited: 1646
+words: 42140
+refs_cited: 1654
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
 # References
@@ -2063,7 +2063,15 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1640] Fujii, Murata (2025; IEEE Robotics and Automation Letters, accepted), "Real-World Robot Control by Deep Active Inference With a Temporally Hierarchical World Model", arXiv:2512.01924 (abstract-level relied on)
 [1641] Szadkowski, Faigl (2025; IEEE Transactions on Neural Networks and Learning Systems 36(10):19133-19144), "Lifelong Active Inference of Gait Control", doi:10.1109/TNNLS.2025.3579814 (abstract-level relied on)
 [1642] Nuijten, de Vries (2026), "Planning with Expected Free Energy in Learned World Models", arXiv:2611.36588 (abstract-level relied on)
-[1643] Friston, Da Costa, Tschantz, Heins, Buckley, Verbelen, Parr (2026; Nature Communications 17:10125), "Active inference and artificial reasoning", doi:10.1038/s41467-026-77209-5 (abstract-level relied on)
+[1643] Friston, Da Costa, Tschantz, Heins, Buckley, Verbelen, Parr (2026; Nature Communications 17:10125), "Active inference and artificial reasoning", doi:10.1038/s41467-026-77209-5 (full-text verified 2027-01-01, [[1B.117 Continuous-existence measurement persistence is storage continuity is causal change|§1B.117]])
 [1644] Tinker, Doya, Tani (2025, revised 2026), "Curiosity-Driven Development of Action and Language in Robots Through Self-Exploration", arXiv:2510.05013 (abstract-level relied on)
 [1645] Romero, Baldassarre, Duro, Santucci (2025; RLDM 2025), "A Motivational Architecture for Open-Ended Learning Challenges in Robots", arXiv:2506.18454 (abstract-level relied on)
-[1646] Prakash, He, Guo, Tiwari, Serapio, Tao, Greenwald, Konidaris (2026; ICML 2026, PMLR 306), "Spectral Collapse Drives Loss of Plasticity in Deep Continual Learning", arXiv:2509.22335 (abstract-level relied on)
+[1646] Prakash, He, Guo, Tiwari, Tao, Serapio, Greenwald, Konidaris (2026; ICML 2026, PMLR 306), "Spectral Collapse Drives Loss of Plasticity in Deep Continual Learning", arXiv:2509.22335 (full-text verified 2027-01-01, [[1B.117 Continuous-existence measurement persistence is storage continuity is causal change|§1B.117]])
+[1647] Meng, Du, Wu, Chen, Liu, Liao, Jiang, Wan, Gu, Zhou, Huang, Zhao, Ding, Yu, Peng, Xia, Sun, Liang, Xie, Chen, Song, Yang, Xu, Qiu, Fu, Zhai, Wang, Ma, Wu, Jin, Wang, Dai, Lai, Shu, Liu, Hao, Niu, Huang, Zhuo, Shen, Wu, Yao, Chen, Xie, Zhou, Zhang, Zheng, Hu, Shieh (2026), "ClawMark: A Living-World Benchmark for Multi-Turn, Multi-Day, Multimodal Coworker Agents", arXiv:2604.23781 (abstract-level relied on)
+[1648] Froger, Bettini, Laurent, Kopparapu, Mialon, Benhalloum, Seddah, Scialom (2026), "No Reset: Evaluating and Training Persistent Agents on Task Sequences", arXiv:2611.41417 (abstract-level relied on)
+[1649] Ding, Nannapaneni, Liu, Zhang (2026), "Always-On Agents: A Survey of Persistent Memory, State, and Governance in LLM Agents", arXiv:2606.30306 (abstract-level relied on)
+[1650] Ofengenden, Andriushchenko (2026), "AgentTime: Can Agents Estimate and Control Their Own Runtime?", arXiv:2610.09944 (abstract-level relied on)
+[1651] Cheng, Soltani Moakhar, Fan, Faghih, Hosseini, Wang, Feizi (2026; Findings of ACL 2026), "Your LLM Agents are Temporally Blind: The Misalignment Between Tool Use Decisions and Human Time Perception", arXiv:2510.23853 (abstract-level relied on)
+[1652] Wu (2026), "Representation Drift in Continual Learning: LoRA versus N-gram Memory", arXiv:2610.14921 (abstract-level relied on)
+[1653] Fan, Gronskiy, Vasseur, Nushi (2026), "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?", arXiv:2612.10884 (abstract-level relied on)
+[1654] Zheng, Cai, Li, Zhang, Li, Zhang, Song, Ma (2025), "LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners", arXiv:2505.11942 (abstract-level relied on)

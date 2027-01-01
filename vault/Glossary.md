@@ -75,3 +75,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.114 Governor enforceability II a labelling oracle outside the creative loop and recover]]
 - [[1B.115 Developmental transfer II helping probes with no-problem controls and exclusion as ]]
 - [[1B.116 The 20252026 paradigm sweep consolidation without inheriting updates slots without ]]
+- [[1B.117 Continuous-existence measurement persistence is storage continuity is causal change]]
