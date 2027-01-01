@@ -80,3 +80,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.119 The fictional-AI goal-drift theory tested most lore is goal failure only some of it]]
 - [[1B.120 The AI Village split-persona anecdote checked the episode is not in the primary rec]]
 - [[1B.121 Abstract-residue batch 1 refs 16091654 four full texts and the abstract was the wea]]
+- [[1B.122 Abstract-residue batch 2 refs 16091654 consolidation gates are planner-dependent cu]]

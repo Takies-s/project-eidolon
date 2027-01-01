@@ -1,7 +1,7 @@
 ---
 section: 
 level: 2
-words: 42460
+words: 42463
 refs_cited: 1668
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
@@ -2058,14 +2058,14 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1635] Nowak, Sigmund (2005; Nature 437(7063):1291-1298), "Evolution of indirect reciprocity", doi:10.1038/nature04131 (abstract-level relied on)
 [1636] Anastassacos, Hailes, Musolesi (2020; AAAI 2020, Proceedings of the AAAI Conference on Artificial Intelligence 34(5)), "Partner Selection for the Emergence of Cooperation in Multi-Agent Systems Using Reinforcement Learning", doi:10.1609/aaai.v34i05.6190 (abstract-level relied on)
 [1637] Ueshima, Omidshafiei, Shirado (2024; AAMAS 2024), "Deconstructing Cooperation and Ostracism via Multi-Agent Reinforcement Learning", arXiv:2310.04623 (full-text verified 2027-01-01, [[1B.121 Abstract-residue batch 1 refs 16091654 four full texts and the abstract was the wea|§1B.121]])
-[1638] Lin, Tu, Zhou, Pu, Li, Zhang, Fang, Wang (2026), "SE-JEPA: Self-Evolving Latent World Models", arXiv:2611.39434 (abstract-level relied on)
+[1638] Lin, Tu, Zhou, Pu, Li, Zhang, Fang, Wang (2026), "SE-JEPA: Self-Evolving Latent World Models", arXiv:2611.39434 (full-text verified 2027-01-01, [[1B.122 Abstract-residue batch 2 refs 16091654 consolidation gates are planner-dependent cu|§1B.122]])
 [1639] Zhang, Yang, Zeitler, Wurzberger, Otte, Zu, Kooi, Yang, Yu, Braun (2026), "S²-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models", arXiv:2612.48468 (abstract-level relied on)
 [1640] Fujii, Murata (2025; IEEE Robotics and Automation Letters, accepted), "Real-World Robot Control by Deep Active Inference With a Temporally Hierarchical World Model", arXiv:2512.01924 (abstract-level relied on)
 [1641] Szadkowski, Faigl (2025; IEEE Transactions on Neural Networks and Learning Systems 36(10):19133-19144), "Lifelong Active Inference of Gait Control", doi:10.1109/TNNLS.2025.3579814 (abstract-level relied on)
 [1642] Nuijten, de Vries (2026), "Planning with Expected Free Energy in Learned World Models", arXiv:2611.36588 (abstract-level relied on)
 [1643] Friston, Da Costa, Tschantz, Heins, Buckley, Verbelen, Parr (2026; Nature Communications 17:10125), "Active inference and artificial reasoning", doi:10.1038/s41467-026-77209-5 (full-text verified 2027-01-01, [[1B.117 Continuous-existence measurement persistence is storage continuity is causal change|§1B.117]])
-[1644] Tinker, Doya, Tani (2025, revised 2026), "Curiosity-Driven Development of Action and Language in Robots Through Self-Exploration", arXiv:2510.05013 (abstract-level relied on)
-[1645] Romero, Baldassarre, Duro, Santucci (2025; RLDM 2025), "A Motivational Architecture for Open-Ended Learning Challenges in Robots", arXiv:2506.18454 (abstract-level relied on)
+[1644] Tinker, Doya, Tani (2025, revised 2026), "Curiosity-Driven Development of Action and Language in Robots Through Self-Exploration", arXiv:2510.05013 (full-text verified 2027-01-01, [[1B.122 Abstract-residue batch 2 refs 16091654 consolidation gates are planner-dependent cu|§1B.122]])
+[1645] Romero, Baldassarre, Duro, Santucci (2025; RLDM 2025), "A Motivational Architecture for Open-Ended Learning Challenges in Robots", arXiv:2506.18454 (full-text verified 2027-01-01, [[1B.122 Abstract-residue batch 2 refs 16091654 consolidation gates are planner-dependent cu|§1B.122]])
 [1646] Prakash, He, Guo, Tiwari, Tao, Serapio, Greenwald, Konidaris (2026; ICML 2026, PMLR 306), "Spectral Collapse Drives Loss of Plasticity in Deep Continual Learning", arXiv:2509.22335 (full-text verified 2027-01-01, [[1B.117 Continuous-existence measurement persistence is storage continuity is causal change|§1B.117]])
 [1647] Meng, Du, Wu, Chen, Liu, Liao, Jiang, Wan, Gu, Zhou, Huang, Zhao, Ding, Yu, Peng, Xia, Sun, Liang, Xie, Chen, Song, Yang, Xu, Qiu, Fu, Zhai, Wang, Ma, Wu, Jin, Wang, Dai, Lai, Shu, Liu, Hao, Niu, Huang, Zhuo, Shen, Wu, Yao, Chen, Xie, Zhou, Zhang, Zheng, Hu, Shieh (2026), "ClawMark: A Living-World Benchmark for Multi-Turn, Multi-Day, Multimodal Coworker Agents", arXiv:2604.23781 (full-text verified 2027-01-01, [[1B.118 Goal-drift rationalisation drift that feels like purpose cannot be caught by asking|§1B.118]])
 [1648] Froger, Bettini, Laurent, Kopparapu, Mialon, Benhalloum, Seddah, Scialom (2026), "No Reset: Evaluating and Training Persistent Agents on Task Sequences", arXiv:2611.41417 (full-text verified 2027-01-01, [[1B.118 Goal-drift rationalisation drift that feels like purpose cannot be caught by asking|§1B.118]])
