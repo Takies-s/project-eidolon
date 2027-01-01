@@ -1,7 +1,7 @@
 ---
 section: 
 level: 2
-words: 42456
+words: 42460
 refs_cited: 1668
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
@@ -2033,11 +2033,11 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1610] Borkar, Pattathil (2018; 56th Annual Allerton Conference on Communication, Control, and Computing, pp. 504-511), "Concentration Bounds for Two Time Scale Stochastic Approximation", doi:10.1109/ALLERTON.2018.8636078 arXiv:1806.10798 https://arxiv.org/abs/1806.10798 (abstract-level relied on)
 [1611] Konda, Tsitsiklis (2003; SIAM Journal on Control and Optimization 42(4):1143-1166; preliminary version NeurIPS 1999), "On Actor-Critic Algorithms", doi:10.1137/S0363012901385691 (abstract-level relied on)
 [1612] Sutton, Precup, Singh (1999; Artificial Intelligence 112(1-2):181-211), "Between MDPs and Semi-MDPs: A Framework for Temporal Abstraction in Reinforcement Learning", doi:10.1016/S0004-3702(99)00052-1 (abstract-level relied on)
-[1613] Nachum, Gu, Lee, Levine (2018; NeurIPS 2018), "Data-Efficient Hierarchical Reinforcement Learning", arXiv:1805.08296 https://arxiv.org/abs/1805.08296 (abstract-level relied on)
+[1613] Nachum, Gu, Lee, Levine (2018; NeurIPS 2018), "Data-Efficient Hierarchical Reinforcement Learning", arXiv:1805.08296 https://arxiv.org/abs/1805.08296 (full-text verified 2027-01-01, [[1B.121 Abstract-residue batch 1 refs 16091654 four full texts and the abstract was the wea|§1B.121]])
 [1614] McCloskey, Cohen (1989; Psychology of Learning and Motivation 24), "Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem", doi:10.1016/S0079-7421(08)60536-8 (abstract-level relied on)
 [1615] Dohare, Hernandez-Garcia, Lan, Rahman, Mahmood, Sutton (2024; Nature 632(8026):768-774), "Loss of Plasticity in Deep Continual Learning", doi:10.1038/s41586-024-07711-7 https://pmc.ncbi.nlm.nih.gov/articles/PMC11338828/ (full-text verified 2027-01-01, [[1B.114 Governor enforceability II a labelling oracle outside the creative loop and recover|§1B.114]])
 [1616] Yamashita, Tani (2008; PLoS Computational Biology 4(11):e1000220), "Emergence of Functional Hierarchy in a Multiple Timescale Neural Network Model: A Humanoid Robot Experiment", doi:10.1371/journal.pcbi.1000220 (full-text verified 2027-01-01, [[1B.114 Governor enforceability II a labelling oracle outside the creative loop and recover|§1B.114]])
-[1617] Yu, Kumar, Gupta, Levine, Hausman, Finn (2020; NeurIPS 2020), "Gradient Surgery for Multi-Task Learning", arXiv:2001.06782 https://arxiv.org/abs/2001.06782 (abstract-level relied on)
+[1617] Yu, Kumar, Gupta, Levine, Hausman, Finn (2020; NeurIPS 2020), "Gradient Surgery for Multi-Task Learning", arXiv:2001.06782 https://arxiv.org/abs/2001.06782 (full-text verified 2027-01-01, [[1B.121 Abstract-residue batch 1 refs 16091654 four full texts and the abstract was the wea|§1B.121]])
 [1618] Biba (1977; MITRE ESD-TR-76-372), "Integrity Considerations for Secure Computer Systems", https://www.cerias.purdue.edu/apps/reports_and_papers/view/2834 (abstract-level relied on)
 [1619] Zdancewic, Myers (2001; IEEE Computer Security Foundations Workshop 2001), "Robust Declassification", https://www.cs.cornell.edu/zdance/csfw.pdf (full-text verified 2027-01-01, [[1B.115 Developmental transfer II helping probes with no-problem controls and exclusion as |§1B.115]])
 [1620] Myers, Sabelfeld, Zdancewic (2006; Journal of Computer Security), "Enforcing Robust Declassification and Qualified Robustness", https://www.cse.chalmers.se/~andrei/msz-jcs.pdf (full-text verified 2027-01-01, [[1B.116 The 20252026 paradigm sweep consolidation without inheriting updates slots without |§1B.116]])
@@ -2057,7 +2057,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1634] Brewer (1999; Journal of Social Issues 55(3):429-444), "The Psychology of Prejudice: Ingroup Love or Outgroup Hate?", doi:10.1111/0022-4537.00126 (abstract-level relied on)
 [1635] Nowak, Sigmund (2005; Nature 437(7063):1291-1298), "Evolution of indirect reciprocity", doi:10.1038/nature04131 (abstract-level relied on)
 [1636] Anastassacos, Hailes, Musolesi (2020; AAAI 2020, Proceedings of the AAAI Conference on Artificial Intelligence 34(5)), "Partner Selection for the Emergence of Cooperation in Multi-Agent Systems Using Reinforcement Learning", doi:10.1609/aaai.v34i05.6190 (abstract-level relied on)
-[1637] Ueshima, Omidshafiei, Shirado (2024; AAMAS 2024), "Deconstructing Cooperation and Ostracism via Multi-Agent Reinforcement Learning", arXiv:2310.04623 (abstract-level relied on)
+[1637] Ueshima, Omidshafiei, Shirado (2024; AAMAS 2024), "Deconstructing Cooperation and Ostracism via Multi-Agent Reinforcement Learning", arXiv:2310.04623 (full-text verified 2027-01-01, [[1B.121 Abstract-residue batch 1 refs 16091654 four full texts and the abstract was the wea|§1B.121]])
 [1638] Lin, Tu, Zhou, Pu, Li, Zhang, Fang, Wang (2026), "SE-JEPA: Self-Evolving Latent World Models", arXiv:2611.39434 (abstract-level relied on)
 [1639] Zhang, Yang, Zeitler, Wurzberger, Otte, Zu, Kooi, Yang, Yu, Braun (2026), "S²-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models", arXiv:2612.48468 (abstract-level relied on)
 [1640] Fujii, Murata (2025; IEEE Robotics and Automation Letters, accepted), "Real-World Robot Control by Deep Active Inference With a Temporally Hierarchical World Model", arXiv:2512.01924 (abstract-level relied on)
@@ -2074,7 +2074,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1651] Cheng, Soltani Moakhar, Fan, Faghih, Hosseini, Wang, Feizi (2026; Findings of ACL 2026), "Your LLM Agents are Temporally Blind: The Misalignment Between Tool Use Decisions and Human Time Perception", arXiv:2510.23853 (abstract-level relied on)
 [1652] Wu (2026), "Representation Drift in Continual Learning: LoRA versus N-gram Memory", arXiv:2610.14921 (abstract-level relied on)
 [1653] Fan, Gronskiy, Vasseur, Nushi (2026), "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?", arXiv:2612.10884 (abstract-level relied on)
-[1654] Zheng, Cai, Li, Zhang, Li, Zhang, Song, Ma (2025), "LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners", arXiv:2505.11942 (abstract-level relied on)
+[1654] Zheng, Cai, Li, Zhang, Li, Zhang, Song, Ma (2025), "LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners", arXiv:2505.11942 (full-text verified 2027-01-01, [[1B.121 Abstract-residue batch 1 refs 16091654 four full texts and the abstract was the wea|§1B.121]])
 [1655] Arike, Donoway, Bartsch, Hobbhahn (2025), "Technical Report: Evaluating Goal Drift in Language Model Agents", arXiv:2505.02709 (full-text verified 2027-01-01, [[1B.119 The fictional-AI goal-drift theory tested most lore is goal failure only some of it|§1B.119]])
 [1656] Arcuschin, Janiak, Krzyzanowski, Rajamanoharan, Nanda, Conmy (2025; ICML 2026), "Chain-of-Thought Reasoning In The Wild Is Not Always Faithful", arXiv:2503.08679 (abstract-level relied on)
 [1657] Everitt, Filan, Daswani, Hutter (2016; AGI-16), "Self-Modification of Policy and Utility Function in Rational Agents", arXiv:1605.03142 (full-text verified 2027-01-01, [[1B.119 The fictional-AI goal-drift theory tested most lore is goal failure only some of it|§1B.119]])
