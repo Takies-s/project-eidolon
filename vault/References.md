@@ -1,8 +1,8 @@
 ---
 section: 
 level: 2
-words: 42140
-refs_cited: 1654
+words: 42264
+refs_cited: 1660
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
 # References
@@ -2067,11 +2067,17 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1644] Tinker, Doya, Tani (2025, revised 2026), "Curiosity-Driven Development of Action and Language in Robots Through Self-Exploration", arXiv:2510.05013 (abstract-level relied on)
 [1645] Romero, Baldassarre, Duro, Santucci (2025; RLDM 2025), "A Motivational Architecture for Open-Ended Learning Challenges in Robots", arXiv:2506.18454 (abstract-level relied on)
 [1646] Prakash, He, Guo, Tiwari, Tao, Serapio, Greenwald, Konidaris (2026; ICML 2026, PMLR 306), "Spectral Collapse Drives Loss of Plasticity in Deep Continual Learning", arXiv:2509.22335 (full-text verified 2027-01-01, [[1B.117 Continuous-existence measurement persistence is storage continuity is causal change|§1B.117]])
-[1647] Meng, Du, Wu, Chen, Liu, Liao, Jiang, Wan, Gu, Zhou, Huang, Zhao, Ding, Yu, Peng, Xia, Sun, Liang, Xie, Chen, Song, Yang, Xu, Qiu, Fu, Zhai, Wang, Ma, Wu, Jin, Wang, Dai, Lai, Shu, Liu, Hao, Niu, Huang, Zhuo, Shen, Wu, Yao, Chen, Xie, Zhou, Zhang, Zheng, Hu, Shieh (2026), "ClawMark: A Living-World Benchmark for Multi-Turn, Multi-Day, Multimodal Coworker Agents", arXiv:2604.23781 (abstract-level relied on)
-[1648] Froger, Bettini, Laurent, Kopparapu, Mialon, Benhalloum, Seddah, Scialom (2026), "No Reset: Evaluating and Training Persistent Agents on Task Sequences", arXiv:2611.41417 (abstract-level relied on)
+[1647] Meng, Du, Wu, Chen, Liu, Liao, Jiang, Wan, Gu, Zhou, Huang, Zhao, Ding, Yu, Peng, Xia, Sun, Liang, Xie, Chen, Song, Yang, Xu, Qiu, Fu, Zhai, Wang, Ma, Wu, Jin, Wang, Dai, Lai, Shu, Liu, Hao, Niu, Huang, Zhuo, Shen, Wu, Yao, Chen, Xie, Zhou, Zhang, Zheng, Hu, Shieh (2026), "ClawMark: A Living-World Benchmark for Multi-Turn, Multi-Day, Multimodal Coworker Agents", arXiv:2604.23781 (full-text verified 2027-01-01, [[1B.118 Goal-drift rationalisation drift that feels like purpose cannot be caught by asking|§1B.118]])
+[1648] Froger, Bettini, Laurent, Kopparapu, Mialon, Benhalloum, Seddah, Scialom (2026), "No Reset: Evaluating and Training Persistent Agents on Task Sequences", arXiv:2611.41417 (full-text verified 2027-01-01, [[1B.118 Goal-drift rationalisation drift that feels like purpose cannot be caught by asking|§1B.118]])
 [1649] Ding, Nannapaneni, Liu, Zhang (2026), "Always-On Agents: A Survey of Persistent Memory, State, and Governance in LLM Agents", arXiv:2606.30306 (abstract-level relied on)
 [1650] Ofengenden, Andriushchenko (2026), "AgentTime: Can Agents Estimate and Control Their Own Runtime?", arXiv:2610.09944 (abstract-level relied on)
 [1651] Cheng, Soltani Moakhar, Fan, Faghih, Hosseini, Wang, Feizi (2026; Findings of ACL 2026), "Your LLM Agents are Temporally Blind: The Misalignment Between Tool Use Decisions and Human Time Perception", arXiv:2510.23853 (abstract-level relied on)
 [1652] Wu (2026), "Representation Drift in Continual Learning: LoRA versus N-gram Memory", arXiv:2610.14921 (abstract-level relied on)
 [1653] Fan, Gronskiy, Vasseur, Nushi (2026), "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?", arXiv:2612.10884 (abstract-level relied on)
 [1654] Zheng, Cai, Li, Zhang, Li, Zhang, Song, Ma (2025), "LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners", arXiv:2505.11942 (abstract-level relied on)
+[1655] Arike, Donoway, Bartsch, Hobbhahn (2025), "Technical Report: Evaluating Goal Drift in Language Model Agents", arXiv:2505.02709 (abstract-level relied on)
+[1656] Arcuschin, Janiak, Krzyzanowski, Rajamanoharan, Nanda, Conmy (2025; ICML 2026), "Chain-of-Thought Reasoning In The Wild Is Not Always Faithful", arXiv:2503.08679 (abstract-level relied on)
+[1657] Everitt, Filan, Daswani, Hutter (2016; AGI-16), "Self-Modification of Policy and Utility Function in Rational Agents", arXiv:1605.03142 (abstract-level relied on)
+[1658] Everitt, Garbacea, Bellot, Richens, Papadatos, Campos, Shah (2025), "Evaluating the Goal-Directedness of Large Language Models", arXiv:2504.11844 (abstract-level relied on)
+[1659] Sahoo, Chadha, Jain, Chaudhary (2026), "SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improvement", arXiv:2603.06333 (abstract-level relied on)
+[1660] Cox, Kianersi, Garriga-Alonso (2026), "Post-Hoc Reasoning in Chain of Thought: Decoding and Steering Pre-Committed Answers", arXiv:2603.01437 (abstract-level relied on)

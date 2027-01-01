@@ -76,3 +76,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.115 Developmental transfer II helping probes with no-problem controls and exclusion as ]]
 - [[1B.116 The 20252026 paradigm sweep consolidation without inheriting updates slots without ]]
 - [[1B.117 Continuous-existence measurement persistence is storage continuity is causal change]]
+- [[1B.118 Goal-drift rationalisation drift that feels like purpose cannot be caught by asking]]
