@@ -1,8 +1,8 @@
 ---
 section: 
 level: 2
-words: 42264
-refs_cited: 1660
+words: 42366
+refs_cited: 1665
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
 # References
@@ -2075,9 +2075,14 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1652] Wu (2026), "Representation Drift in Continual Learning: LoRA versus N-gram Memory", arXiv:2610.14921 (abstract-level relied on)
 [1653] Fan, Gronskiy, Vasseur, Nushi (2026), "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?", arXiv:2612.10884 (abstract-level relied on)
 [1654] Zheng, Cai, Li, Zhang, Li, Zhang, Song, Ma (2025), "LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners", arXiv:2505.11942 (abstract-level relied on)
-[1655] Arike, Donoway, Bartsch, Hobbhahn (2025), "Technical Report: Evaluating Goal Drift in Language Model Agents", arXiv:2505.02709 (abstract-level relied on)
+[1655] Arike, Donoway, Bartsch, Hobbhahn (2025), "Technical Report: Evaluating Goal Drift in Language Model Agents", arXiv:2505.02709 (full-text verified 2027-01-01, [[1B.119 The fictional-AI goal-drift theory tested most lore is goal failure only some of it|§1B.119]])
 [1656] Arcuschin, Janiak, Krzyzanowski, Rajamanoharan, Nanda, Conmy (2025; ICML 2026), "Chain-of-Thought Reasoning In The Wild Is Not Always Faithful", arXiv:2503.08679 (abstract-level relied on)
-[1657] Everitt, Filan, Daswani, Hutter (2016; AGI-16), "Self-Modification of Policy and Utility Function in Rational Agents", arXiv:1605.03142 (abstract-level relied on)
+[1657] Everitt, Filan, Daswani, Hutter (2016; AGI-16), "Self-Modification of Policy and Utility Function in Rational Agents", arXiv:1605.03142 (full-text verified 2027-01-01, [[1B.119 The fictional-AI goal-drift theory tested most lore is goal failure only some of it|§1B.119]])
 [1658] Everitt, Garbacea, Bellot, Richens, Papadatos, Campos, Shah (2025), "Evaluating the Goal-Directedness of Large Language Models", arXiv:2504.11844 (abstract-level relied on)
 [1659] Sahoo, Chadha, Jain, Chaudhary (2026), "SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improvement", arXiv:2603.06333 (abstract-level relied on)
 [1660] Cox, Kianersi, Garriga-Alonso (2026), "Post-Hoc Reasoning in Chain of Thought: Decoding and Steering Pre-Committed Answers", arXiv:2603.01437 (abstract-level relied on)
+[1661] Sermanet, Majumdar, Sindhwani (2025), "SciFi-Benchmark: How Would AI-Powered Robots Behave in Science Fiction Literature?", arXiv:2503.10706 https://ar5iv.labs.arxiv.org/html/2503.10706 (full-text verified 2027-01-01, [[1B.119 The fictional-AI goal-drift theory tested most lore is goal failure only some of it|§1B.119]])
+[1662] Sermanet, Majumdar, Irpan, Kalashnikov, Sindhwani (2025), "Generating Robot Constitutions & Benchmarks for Semantic Safety", arXiv:2503.08663 https://arxiv.org/html/2503.08663v1 (abstract-level relied on)
+[1663] Bostrom (2012; Minds and Machines 22(2):71-85), "The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents", doi:10.1007/s11023-012-9281-3 (abstract-level relied on)
+[1664] Benson-Tilsen, Soares (2016; Machine Intelligence Research Institute), "Formalizing Convergent Instrumental Goals", https://intelligence.org/files/FormalizingConvergentGoals.pdf (abstract-level relied on)
+[1665] Hadshar (2023), "A Review of the Evidence for Existential Risk from AI via Misaligned Power-Seeking", arXiv:2310.18244 https://arxiv.org/html/2310.18244 (abstract-level relied on)
