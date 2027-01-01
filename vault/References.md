@@ -1,8 +1,8 @@
 ---
 section: 
 level: 2
-words: 41508
-refs_cited: 1627
+words: 41714
+refs_cited: 1637
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
 # References
@@ -2039,12 +2039,22 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1616] Yamashita, Tani (2008; PLoS Computational Biology 4(11):e1000220), "Emergence of Functional Hierarchy in a Multiple Timescale Neural Network Model: A Humanoid Robot Experiment", doi:10.1371/journal.pcbi.1000220 (full-text verified 2027-01-01, [[1B.114 Governor enforceability II a labelling oracle outside the creative loop and recover|§1B.114]])
 [1617] Yu, Kumar, Gupta, Levine, Hausman, Finn (2020; NeurIPS 2020), "Gradient Surgery for Multi-Task Learning", arXiv:2001.06782 https://arxiv.org/abs/2001.06782 (abstract-level relied on)
 [1618] Biba (1977; MITRE ESD-TR-76-372), "Integrity Considerations for Secure Computer Systems", https://www.cerias.purdue.edu/apps/reports_and_papers/view/2834 (abstract-level relied on)
-[1619] Zdancewic, Myers (2001; IEEE Computer Security Foundations Workshop 2001), "Robust Declassification", https://www.cs.cornell.edu/zdance/csfw.pdf (abstract-level relied on)
+[1619] Zdancewic, Myers (2001; IEEE Computer Security Foundations Workshop 2001), "Robust Declassification", https://www.cs.cornell.edu/zdance/csfw.pdf (full-text verified 2027-01-01, [[1B.115 Developmental transfer II helping probes with no-problem controls and exclusion as |§1B.115]])
 [1620] Myers, Sabelfeld, Zdancewic (2006; Journal of Computer Security), "Enforcing Robust Declassification and Qualified Robustness", https://www.cse.chalmers.se/~andrei/msz-jcs.pdf (abstract-level relied on)
 [1621] Schneider (2000; ACM Transactions on Information and System Security 3(1):30-50), "Enforceable Security Policies" (abstract-level relied on)
 [1622] Ligatti, Bauer, Walker (2005; International Journal of Information Security 4(1-2):2-16), "Edit Automata: Enforcement Mechanisms for Run-time Security Policies", http://users.ece.cmu.edu/~lbauer/papers/editauto.pdf (abstract-level relied on)
 [1623] Coker, Guttman, Loscocco, Herzog, Millen, O'Hanlon, Ramsdell, Segall, Sheehy, Sniffen (2011; International Journal of Information Security 10(2):63-81), "Principles of Remote Attestation", doi:10.1007/s10207-011-0124-7 (abstract-level relied on)
-[1624] Dijkstra (1974; Communications of the ACM 17(11):643-644), "Self-stabilizing Systems in Spite of Distributed Control", https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD426.html (abstract-level relied on)
+[1624] Dijkstra (1974; Communications of the ACM 17(11):643-644), "Self-stabilizing Systems in Spite of Distributed Control", https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD426.html (full-text verified 2027-01-01, [[1B.115 Developmental transfer II helping probes with no-problem controls and exclusion as |§1B.115]])
 [1625] Castro, Liskov (1999; OSDI '99; journal version ACM Transactions on Computer Systems 20(4), 2002), "Practical Byzantine Fault Tolerance" / "Practical Byzantine Fault Tolerance and Proactive Recovery", doi:10.1145/571637.571640 (abstract-level relied on)
 [1626] Steinhardt, Koh, Liang (2017; NeurIPS 2017), "Certified Defenses for Data Poisoning Attacks", https://papers.neurips.cc/paper/2017/file/9d7311ba459f9e45ed746755a32dcd11-Paper.pdf (abstract-level relied on)
 [1627] Liu, Liang, Zhang, Liu, Li, Guo, Yu (2026; arXiv:2610.13267), "Forgetting is Not Always Bad: A Neuro-Inspired Memory Repair Mechanism for Poisoned LLM Agents", https://arxiv.org/html/2610.13267v1 (abstract-level relied on)
+[1628] Svetlova, Nichols, Brownell (2010; Child Development 81(6):1814-1827), "Toddlers' Prosocial Behavior: From Instrumental to Empathic to Altruistic Helping", doi:10.1111/j.1467-8624.2010.01512.x (abstract-level relied on)
+[1629] Sommerville, Enright, Horton, Lucca, Sitch, Kirchner-Adelhart (2018; Cognition 177:12-20), "Infants' prosocial behavior is governed by cost-benefit analyses", doi:10.1016/j.cognition.2018.03.021 (abstract-level relied on)
+[1630] Warneken (2013; Cognition 126(1):101-108), "Young children proactively remedy unnoticed accidents", doi:10.1016/j.cognition.2012.09.011 (abstract-level relied on)
+[1631] Vaish, Carpenter, Tomasello (2010; Child Development 81(6):1661-1669), "Young children selectively avoid helping people with harmful intentions", doi:10.1111/j.1467-8624.2010.01500.x (abstract-level relied on)
+[1632] Jin, Baillargeon (2017; PNAS 114(31):8199-8204), "Infants possess an abstract expectation of ingroup support", doi:10.1073/pnas.1706286114 (abstract-level relied on)
+[1633] Over, Carpenter (2009; Developmental Science 12(3):F1-F8), "Priming third-party ostracism increases affiliative imitation in children", doi:10.1111/j.1467-7687.2008.00820.x (abstract-level relied on)
+[1634] Brewer (1999; Journal of Social Issues 55(3):429-444), "The Psychology of Prejudice: Ingroup Love or Outgroup Hate?", doi:10.1111/0022-4537.00126 (abstract-level relied on)
+[1635] Nowak, Sigmund (2005; Nature 437(7063):1291-1298), "Evolution of indirect reciprocity", doi:10.1038/nature04131 (abstract-level relied on)
+[1636] Anastassacos, Hailes, Musolesi (2020; AAAI 2020, Proceedings of the AAAI Conference on Artificial Intelligence 34(5)), "Partner Selection for the Emergence of Cooperation in Multi-Agent Systems Using Reinforcement Learning", doi:10.1609/aaai.v34i05.6190 (abstract-level relied on)
+[1637] Ueshima, Omidshafiei, Shirado (2024; AAMAS 2024), "Deconstructing Cooperation and Ostracism via Multi-Agent Reinforcement Learning", arXiv:2310.04623 (abstract-level relied on)
