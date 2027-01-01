@@ -1,7 +1,7 @@
 ---
 section: 
 level: 2
-words: 42463
+words: 42470
 refs_cited: 1668
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
@@ -2062,7 +2062,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1639] Zhang, Yang, Zeitler, Wurzberger, Otte, Zu, Kooi, Yang, Yu, Braun (2026), "S²-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models", arXiv:2612.48468 (abstract-level relied on)
 [1640] Fujii, Murata (2025; IEEE Robotics and Automation Letters, accepted), "Real-World Robot Control by Deep Active Inference With a Temporally Hierarchical World Model", arXiv:2512.01924 (abstract-level relied on)
 [1641] Szadkowski, Faigl (2025; IEEE Transactions on Neural Networks and Learning Systems 36(10):19133-19144), "Lifelong Active Inference of Gait Control", doi:10.1109/TNNLS.2025.3579814 (abstract-level relied on)
-[1642] Nuijten, de Vries (2026), "Planning with Expected Free Energy in Learned World Models", arXiv:2611.36588 (abstract-level relied on)
+[1642] Nuijten, de Vries (2026), "Planning with Expected Free Energy in Learned World Models", arXiv:2611.36588 (full-text verified 2027-01-01, [[1B.123 Abstract-residue batch 3 refs 16091654 curiosity is load-bearing but its weight is |§1B.123]])
 [1643] Friston, Da Costa, Tschantz, Heins, Buckley, Verbelen, Parr (2026; Nature Communications 17:10125), "Active inference and artificial reasoning", doi:10.1038/s41467-026-77209-5 (full-text verified 2027-01-01, [[1B.117 Continuous-existence measurement persistence is storage continuity is causal change|§1B.117]])
 [1644] Tinker, Doya, Tani (2025, revised 2026), "Curiosity-Driven Development of Action and Language in Robots Through Self-Exploration", arXiv:2510.05013 (full-text verified 2027-01-01, [[1B.122 Abstract-residue batch 2 refs 16091654 consolidation gates are planner-dependent cu|§1B.122]])
 [1645] Romero, Baldassarre, Duro, Santucci (2025; RLDM 2025), "A Motivational Architecture for Open-Ended Learning Challenges in Robots", arXiv:2506.18454 (full-text verified 2027-01-01, [[1B.122 Abstract-residue batch 2 refs 16091654 consolidation gates are planner-dependent cu|§1B.122]])
@@ -2071,9 +2071,9 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1648] Froger, Bettini, Laurent, Kopparapu, Mialon, Benhalloum, Seddah, Scialom (2026), "No Reset: Evaluating and Training Persistent Agents on Task Sequences", arXiv:2611.41417 (full-text verified 2027-01-01, [[1B.118 Goal-drift rationalisation drift that feels like purpose cannot be caught by asking|§1B.118]])
 [1649] Ding, Nannapaneni, Liu, Zhang (2026), "Always-On Agents: A Survey of Persistent Memory, State, and Governance in LLM Agents", arXiv:2606.30306 https://arxiv.org/html/2606.30306v1 (full-text verified 2027-01-01, [[1B.120 The AI Village split-persona anecdote checked the episode is not in the primary rec|§1B.120]])
 [1650] Ofengenden, Andriushchenko (2026), "AgentTime: Can Agents Estimate and Control Their Own Runtime?", arXiv:2610.09944 https://arxiv.org/html/2610.09944v2 (full-text verified 2027-01-01, [[1B.120 The AI Village split-persona anecdote checked the episode is not in the primary rec|§1B.120]])
-[1651] Cheng, Soltani Moakhar, Fan, Faghih, Hosseini, Wang, Feizi (2026; Findings of ACL 2026), "Your LLM Agents are Temporally Blind: The Misalignment Between Tool Use Decisions and Human Time Perception", arXiv:2510.23853 (abstract-level relied on)
+[1651] Cheng, Soltani Moakhar, Fan, Hosseini, Faghih, Sodagar, Wang, Feizi (2026; Findings of ACL 2026), "Your LLM Agents are Temporally Blind: The Misalignment Between Tool Use Decisions and Human Time Perception", arXiv:2510.23853 (full-text verified 2027-01-01, [[1B.123 Abstract-residue batch 3 refs 16091654 curiosity is load-bearing but its weight is |§1B.123]]; author list corrected)
 [1652] Wu (2026), "Representation Drift in Continual Learning: LoRA versus N-gram Memory", arXiv:2610.14921 (abstract-level relied on)
-[1653] Fan, Gronskiy, Vasseur, Nushi (2026), "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?", arXiv:2612.10884 (abstract-level relied on)
+[1653] Fan, Gronskiy, Vasseur, Nushi (2026), "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?", arXiv:2612.10884 (full-text verified 2027-01-01, [[1B.123 Abstract-residue batch 3 refs 16091654 curiosity is load-bearing but its weight is |§1B.123]])
 [1654] Zheng, Cai, Li, Zhang, Li, Zhang, Song, Ma (2025), "LifelongAgentBench: Evaluating LLM Agents as Lifelong Learners", arXiv:2505.11942 (full-text verified 2027-01-01, [[1B.121 Abstract-residue batch 1 refs 16091654 four full texts and the abstract was the wea|§1B.121]])
 [1655] Arike, Donoway, Bartsch, Hobbhahn (2025), "Technical Report: Evaluating Goal Drift in Language Model Agents", arXiv:2505.02709 (full-text verified 2027-01-01, [[1B.119 The fictional-AI goal-drift theory tested most lore is goal failure only some of it|§1B.119]])
 [1656] Arcuschin, Janiak, Krzyzanowski, Rajamanoharan, Nanda, Conmy (2025; ICML 2026), "Chain-of-Thought Reasoning In The Wild Is Not Always Faithful", arXiv:2503.08679 (abstract-level relied on)
