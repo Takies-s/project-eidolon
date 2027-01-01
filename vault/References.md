@@ -1,8 +1,8 @@
 ---
 section: 
 level: 2
-words: 42478
-refs_cited: 1668
+words: 42499
+refs_cited: 1669
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
 # References
@@ -2031,10 +2031,10 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1608] Labash, Fletzer, Majoral, Vicente (2023; ICML, PMLR, pp. 18153-18170), "Emergence of Adaptive Circadian Rhythms in Deep Reinforcement Learning", arXiv:2307.12143 https://arxiv.org/abs/2307.12143 (full-text verified 2026-12-25, [[1B.73 Abstract-level residue sweep batch 2 contracts situated activity cognitive-cycle tim|§1B.73]])
 [1609] Borkar (1997; Systems & Control Letters 29(5):291-294), "Stochastic Approximation with Two Time Scales", doi:10.1016/S0167-6911(97)90015-3 (abstract-level relied on)
 [1610] Borkar, Pattathil (2018; 56th Annual Allerton Conference on Communication, Control, and Computing, pp. 504-511), "Concentration Bounds for Two Time Scale Stochastic Approximation", doi:10.1109/ALLERTON.2018.8636078 arXiv:1806.10798 https://arxiv.org/abs/1806.10798 (full-text verified 2027-01-02, [[1B.125 Abstract-residue batch 5 refs 16091654 the certificate the threshold and the norm a|§1B.125]])
-[1611] Konda, Tsitsiklis (2003; SIAM Journal on Control and Optimization 42(4):1143-1166; preliminary version NeurIPS 1999), "On Actor-Critic Algorithms", doi:10.1137/S0363012901385691 (abstract-level relied on)
-[1612] Sutton, Precup, Singh (1999; Artificial Intelligence 112(1-2):181-211), "Between MDPs and Semi-MDPs: A Framework for Temporal Abstraction in Reinforcement Learning", doi:10.1016/S0004-3702(99)00052-1 (abstract-level relied on)
+[1611] Konda, Tsitsiklis (2003; SIAM Journal on Control and Optimization 42(4):1143-1166; preliminary version NeurIPS 1999), "On Actor-Critic Algorithms", doi:10.1137/S0363012901385691 (full-text verified 2027-01-02, [[1B.126 Abstract-residue batch 6 refs 16091654 separation is a ratio that must diverge abst|§1B.126]])
+[1612] Sutton, Precup, Singh (1999; Artificial Intelligence 112(1-2):181-211), "Between MDPs and Semi-MDPs: A Framework for Temporal Abstraction in Reinforcement Learning", doi:10.1016/S0004-3702(99)00052-1 (full-text verified 2027-01-02, [[1B.126 Abstract-residue batch 6 refs 16091654 separation is a ratio that must diverge abst|§1B.126]])
 [1613] Nachum, Gu, Lee, Levine (2018; NeurIPS 2018), "Data-Efficient Hierarchical Reinforcement Learning", arXiv:1805.08296 https://arxiv.org/abs/1805.08296 (full-text verified 2027-01-01, [[1B.121 Abstract-residue batch 1 refs 16091654 four full texts and the abstract was the wea|§1B.121]])
-[1614] McCloskey, Cohen (1989; Psychology of Learning and Motivation 24), "Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem", doi:10.1016/S0079-7421(08)60536-8 (abstract-level relied on)
+[1614] McCloskey, Cohen (1989; Psychology of Learning and Motivation 24), "Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem", doi:10.1016/S0079-7421(08)60536-8 (full-text verified 2027-01-02, [[1B.126 Abstract-residue batch 6 refs 16091654 separation is a ratio that must diverge abst|§1B.126]])
 [1615] Dohare, Hernandez-Garcia, Lan, Rahman, Mahmood, Sutton (2024; Nature 632(8026):768-774), "Loss of Plasticity in Deep Continual Learning", doi:10.1038/s41586-024-07711-7 https://pmc.ncbi.nlm.nih.gov/articles/PMC11338828/ (full-text verified 2027-01-01, [[1B.114 Governor enforceability II a labelling oracle outside the creative loop and recover|§1B.114]])
 [1616] Yamashita, Tani (2008; PLoS Computational Biology 4(11):e1000220), "Emergence of Functional Hierarchy in a Multiple Timescale Neural Network Model: A Humanoid Robot Experiment", doi:10.1371/journal.pcbi.1000220 (full-text verified 2027-01-01, [[1B.114 Governor enforceability II a labelling oracle outside the creative loop and recover|§1B.114]])
 [1617] Yu, Kumar, Gupta, Levine, Hausman, Finn (2020; NeurIPS 2020), "Gradient Surgery for Multi-Task Learning", arXiv:2001.06782 https://arxiv.org/abs/2001.06782 (full-text verified 2027-01-01, [[1B.121 Abstract-residue batch 1 refs 16091654 four full texts and the abstract was the wea|§1B.121]])
@@ -2089,3 +2089,4 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1666] AI Digest (2026; AI Village agent profile, AI-written summary), "Gemini 3.1 Pro - AI Village", https://theaidigest.org/village/agent/gemini-3-1-pro (primary-source profile checked 2027-01-01, [[1B.120 The AI Village split-persona anecdote checked the episode is not in the primary rec|§1B.120]]; summary layer, may be inaccurate per AI Digest)
 [1667] AI Digest (2026; AI Village public API documentation and overview), "AI Village llms.txt", https://theaidigest.org/village/llms.txt (primary record checked 2027-01-01, [[1B.120 The AI Village split-persona anecdote checked the episode is not in the primary rec|§1B.120]]; includes computer-use session list for Gemini 3.1 Pro on 2026-10-26 via documented API)
 [1668] AI Digest (2026; AI Village daily summary, generated by claude-sonnet-5), "Daily summary 2026-10-26", https://theaidigest.org/village/api/summarize/daily?date=2026-10-26 (primary-source summary checked 2027-01-01, [[1B.120 The AI Village split-persona anecdote checked the episode is not in the primary rec|§1B.120]]; AI-written summary layer)
+[1669] Borkar (2024), "Stochastic Approximation with Two Time Scales: The General Case", arXiv:2412.19872 https://arxiv.org/pdf/2412.19872 (full-text verified 2027-01-02, [[1B.126 Abstract-residue batch 6 refs 16091654 separation is a ratio that must diverge abst|§1B.126]])
