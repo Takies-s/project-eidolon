@@ -1,7 +1,7 @@
 ---
 section: 
 level: 2
-words: 42473
+words: 42478
 refs_cited: 1668
 parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative Host from Ringmaster]]"
 ---
@@ -2030,7 +2030,7 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 
 [1608] Labash, Fletzer, Majoral, Vicente (2023; ICML, PMLR, pp. 18153-18170), "Emergence of Adaptive Circadian Rhythms in Deep Reinforcement Learning", arXiv:2307.12143 https://arxiv.org/abs/2307.12143 (full-text verified 2026-12-25, [[1B.73 Abstract-level residue sweep batch 2 contracts situated activity cognitive-cycle tim|§1B.73]])
 [1609] Borkar (1997; Systems & Control Letters 29(5):291-294), "Stochastic Approximation with Two Time Scales", doi:10.1016/S0167-6911(97)90015-3 (abstract-level relied on)
-[1610] Borkar, Pattathil (2018; 56th Annual Allerton Conference on Communication, Control, and Computing, pp. 504-511), "Concentration Bounds for Two Time Scale Stochastic Approximation", doi:10.1109/ALLERTON.2018.8636078 arXiv:1806.10798 https://arxiv.org/abs/1806.10798 (abstract-level relied on)
+[1610] Borkar, Pattathil (2018; 56th Annual Allerton Conference on Communication, Control, and Computing, pp. 504-511), "Concentration Bounds for Two Time Scale Stochastic Approximation", doi:10.1109/ALLERTON.2018.8636078 arXiv:1806.10798 https://arxiv.org/abs/1806.10798 (full-text verified 2027-01-02, [[1B.125 Abstract-residue batch 5 refs 16091654 the certificate the threshold and the norm a|§1B.125]])
 [1611] Konda, Tsitsiklis (2003; SIAM Journal on Control and Optimization 42(4):1143-1166; preliminary version NeurIPS 1999), "On Actor-Critic Algorithms", doi:10.1137/S0363012901385691 (abstract-level relied on)
 [1612] Sutton, Precup, Singh (1999; Artificial Intelligence 112(1-2):181-211), "Between MDPs and Semi-MDPs: A Framework for Temporal Abstraction in Reinforcement Learning", doi:10.1016/S0004-3702(99)00052-1 (abstract-level relied on)
 [1613] Nachum, Gu, Lee, Levine (2018; NeurIPS 2018), "Data-Efficient Hierarchical Reinforcement Learning", arXiv:1805.08296 https://arxiv.org/abs/1805.08296 (full-text verified 2027-01-01, [[1B.121 Abstract-residue batch 1 refs 16091654 four full texts and the abstract was the wea|§1B.121]])
@@ -2046,17 +2046,17 @@ Entries [62]–[96] are abstract-level verified unless stated otherwise; venues 
 [1623] Coker, Guttman, Loscocco, Herzog, Millen, O'Hanlon, Ramsdell, Segall, Sheehy, Sniffen (2011; International Journal of Information Security 10(2):63-81), "Principles of Remote Attestation", doi:10.1007/s10207-011-0124-7 (abstract-level relied on)
 [1624] Dijkstra (1974; Communications of the ACM 17(11):643-644), "Self-stabilizing Systems in Spite of Distributed Control", https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD426.html (full-text verified 2027-01-01, [[1B.115 Developmental transfer II helping probes with no-problem controls and exclusion as |§1B.115]])
 [1625] Castro, Liskov (1999; OSDI '99; journal version ACM Transactions on Computer Systems 20(4), 2002), "Practical Byzantine Fault Tolerance" / "Practical Byzantine Fault Tolerance and Proactive Recovery", doi:10.1145/571637.571640 (abstract-level relied on)
-[1626] Steinhardt, Koh, Liang (2017; NeurIPS 2017), "Certified Defenses for Data Poisoning Attacks", https://papers.neurips.cc/paper/2017/file/9d7311ba459f9e45ed746755a32dcd11-Paper.pdf (abstract-level relied on)
-[1627] Liu, Liang, Zhang, Liu, Li, Guo, Yu (2026; arXiv:2610.13267), "Forgetting is Not Always Bad: A Neuro-Inspired Memory Repair Mechanism for Poisoned LLM Agents", https://arxiv.org/html/2610.13267v1 (abstract-level relied on)
+[1626] Steinhardt, Koh, Liang (2017; NeurIPS 2017), "Certified Defenses for Data Poisoning Attacks", https://papers.neurips.cc/paper/2017/file/9d7311ba459f9e45ed746755a32dcd11-Paper.pdf (full-text verified 2027-01-02, [[1B.125 Abstract-residue batch 5 refs 16091654 the certificate the threshold and the norm a|§1B.125]])
+[1627] Liu, Liang, Zhang, Liu, Li, Guo, Yu (2026; arXiv:2610.13267), "Forgetting is Not Always Bad: A Neuro-Inspired Memory Repair Mechanism for Poisoned LLM Agents", https://arxiv.org/html/2610.13267v1 (full-text verified 2027-01-02, [[1B.125 Abstract-residue batch 5 refs 16091654 the certificate the threshold and the norm a|§1B.125]])
 [1628] Svetlova, Nichols, Brownell (2010; Child Development 81(6):1814-1827), "Toddlers' Prosocial Behavior: From Instrumental to Empathic to Altruistic Helping", doi:10.1111/j.1467-8624.2010.01512.x (abstract-level relied on)
 [1629] Sommerville, Enright, Horton, Lucca, Sitch, Kirchner-Adelhart (2018; Cognition 177:12-20), "Infants' prosocial behavior is governed by cost-benefit analyses", doi:10.1016/j.cognition.2018.03.021 (abstract-level relied on)
 [1630] Warneken (2013; Cognition 126(1):101-108), "Young children proactively remedy unnoticed accidents", doi:10.1016/j.cognition.2012.09.011 (abstract-level relied on)
 [1631] Vaish, Carpenter, Tomasello (2010; Child Development 81(6):1661-1669), "Young children selectively avoid helping people with harmful intentions", doi:10.1111/j.1467-8624.2010.01500.x (abstract-level relied on)
-[1632] Jin, Baillargeon (2017; PNAS 114(31):8199-8204), "Infants possess an abstract expectation of ingroup support", doi:10.1073/pnas.1706286114 (abstract-level relied on)
+[1632] Jin, Baillargeon (2017; PNAS 114(31):8199-8204), "Infants possess an abstract expectation of ingroup support", doi:10.1073/pnas.1706286114 (full-text verified 2027-01-02, [[1B.125 Abstract-residue batch 5 refs 16091654 the certificate the threshold and the norm a|§1B.125]])
 [1633] Over, Carpenter (2009; Developmental Science 12(3):F1-F8), "Priming third-party ostracism increases affiliative imitation in children", doi:10.1111/j.1467-7687.2008.00820.x (abstract-level relied on)
 [1634] Brewer (1999; Journal of Social Issues 55(3):429-444), "The Psychology of Prejudice: Ingroup Love or Outgroup Hate?", doi:10.1111/0022-4537.00126 (abstract-level relied on)
 [1635] Nowak, Sigmund (2005; Nature 437(7063):1291-1298), "Evolution of indirect reciprocity", doi:10.1038/nature04131 (abstract-level relied on)
-[1636] Anastassacos, Hailes, Musolesi (2020; AAAI 2020, Proceedings of the AAAI Conference on Artificial Intelligence 34(5)), "Partner Selection for the Emergence of Cooperation in Multi-Agent Systems Using Reinforcement Learning", doi:10.1609/aaai.v34i05.6190 (abstract-level relied on)
+[1636] Anastassacos, Hailes, Musolesi (2020; AAAI 2020, Proceedings of the AAAI Conference on Artificial Intelligence 34(5)), "Partner Selection for the Emergence of Cooperation in Multi-Agent Systems Using Reinforcement Learning", doi:10.1609/aaai.v34i05.6190 (full-text verified 2027-01-02, [[1B.125 Abstract-residue batch 5 refs 16091654 the certificate the threshold and the norm a|§1B.125]])
 [1637] Ueshima, Omidshafiei, Shirado (2024; AAMAS 2024), "Deconstructing Cooperation and Ostracism via Multi-Agent Reinforcement Learning", arXiv:2310.04623 (full-text verified 2027-01-01, [[1B.121 Abstract-residue batch 1 refs 16091654 four full texts and the abstract was the wea|§1B.121]])
 [1638] Lin, Tu, Zhou, Pu, Li, Zhang, Fang, Wang (2026), "SE-JEPA: Self-Evolving Latent World Models", arXiv:2611.39434 (full-text verified 2027-01-01, [[1B.122 Abstract-residue batch 2 refs 16091654 consolidation gates are planner-dependent cu|§1B.122]])
 [1639] Zhang, Yang, Zeitler, Wurzberger, Otte, Zu, Kooi, Yang, Yu, Braun (2026), "S²-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models", arXiv:2612.48468 (full-text verified 2027-01-02, [[1B.124 Abstract-residue batch 4 refs 16091654 slot identity is appearance identity explora|§1B.124]])

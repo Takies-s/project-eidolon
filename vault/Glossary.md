@@ -83,3 +83,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.122 Abstract-residue batch 2 refs 16091654 consolidation gates are planner-dependent cu]]
 - [[1B.123 Abstract-residue batch 3 refs 16091654 curiosity is load-bearing but its weight is ]]
 - [[1B.124 Abstract-residue batch 4 refs 16091654 slot identity is appearance identity explora]]
+- [[1B.125 Abstract-residue batch 5 refs 16091654 the certificate the threshold and the norm a]]
