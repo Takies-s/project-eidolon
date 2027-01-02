@@ -90,3 +90,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.130 Pre-1197 verification batch 36 deletion leaks at both ends time is four different s]]
 - [[1B.131 Pre-1197 verification batch 37 space is a structure not a sentence and causal talk ]]
 - [[1B.132 Pre-1197 verification batch 38 invariance must be earned across environments counte]]
+- [[1B.133 Pre-1197 verification batch 39 fair play is a mechanism language access is a budget]]
