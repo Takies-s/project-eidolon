@@ -88,3 +88,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.128 Abstract-residue batch 8 refs 16091654 integrity is three policies helping is cue-p]]
 - [[1B.129 Pre-1197 verification batch 35 provenance is procedural deletion is budgeted and ed]]
 - [[1B.130 Pre-1197 verification batch 36 deletion leaks at both ends time is four different s]]
+- [[1B.131 Pre-1197 verification batch 37 space is a structure not a sentence and causal talk ]]
