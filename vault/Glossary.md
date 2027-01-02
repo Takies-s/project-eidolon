@@ -85,3 +85,4 @@ parent: "[[Project Eidolon Creating a New Type of Creative AI a Bounded Creative
 - [[1B.124 Abstract-residue batch 4 refs 16091654 slot identity is appearance identity explora]]
 - [[1B.125 Abstract-residue batch 5 refs 16091654 the certificate the threshold and the norm a]]
 - [[1B.127 Abstract-residue batch 7 refs 16091654 the monitors converse is false attestation i]]
+- [[1B.128 Abstract-residue batch 8 refs 16091654 integrity is three policies helping is cue-p]]
